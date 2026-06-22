@@ -1,65 +1,46 @@
 # 👋 Hi, I'm Radhey Detroja
 
-**Software Engineer @ Odoo | Full-Stack Developer | Open-Source Contributor**
+![Snake animation](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
 
-![Coding](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
+## 🚀 About Me
 
-I’m **Radhey Detroja**, a **Full-Stack Software Engineer** passionate about building **scalable and real-time web applications**.  
-Currently working at **Odoo**, contributing to **production-grade ERP systems** and large open-source codebases.
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 B.Tech in Computer Engineering @ **CHARUSAT** (CGPA: 8.08)
-- 💼 Software Engineer at **Odoo India Pvt. Ltd.**
-- 🏆 Hackathon Finalist (Odoo x SVNIT, Hackwave'23)
-- 🌱 Open-source contributor (**Scribbler JS Notebook**)
-- 📍 Gujarat, India
+- 💻 Software Engineer with a strong interest in building scalable and user-focused applications
+- ⚛️ Full-stack developer experienced with modern web technologies across frontend, backend, and databases
+- 🔍 Passionate about solving real-world problems through clean architecture and efficient system design
+- 🤖 Enthusiastic about AI integrations, automation tools, browser extensions, and developer productivity
+- 🌍 Open-source contributor who enjoys learning, collaborating, and sharing knowledge with the developer community
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Technical Skills
 
-![Connect](https://media.giphy.com/media/xUPGcguWZHRC2HyBRS/giphy.gif)
+### Languages
+[![Languages](https://skillicons.dev/icons?i=js,ts,go,python)](https://skillicons.dev)
 
-- **Languages:** JavaScript, Python, Go  
-- **Frontend:** React, Redux  
-- **Backend:** Node.js, Express, Flask, FastAPI, WebSockets  
-- **Databases:** MongoDB, PostgreSQL, Redis  
-- **Auth & Security:** OAuth, JWT, Passport.js, Session Based  
-- **Tools:** Git, GitHub, Docker, Prisma ORM  
-- **Core:** Data Structures & Algorithms, Networking  
+### Frontend
+[![Frontend](https://skillicons.dev/icons?i=react,next,redux,tailwind,html,css)](https://skillicons.dev)
 
----
+### Backend
+[![Backend](https://skillicons.dev/icons?i=nodejs,express,flask,fastapi)](https://skillicons.dev)
 
-## 💼 Experience
+### Databases & Cloud
+[![Database](https://skillicons.dev/icons?i=mongodb,postgres,redis,supabase,sqlite)](https://skillicons.dev)
 
-**Odoo India Pvt. Ltd. — Software Engineer**  
-Working on **enterprise ERP systems**, contributing to scalable features and modules.
-
-**IvotionTech — Full-Stack Developer Intern**  
-Built full-stack features using **React and Node.js**, APIs, and authentication flows.
+### Tools
+[![Tools](https://skillicons.dev/icons?i=git,github,docker,vercel,postman)](https://skillicons.dev)
 
 ---
 
-## 🚀 Highlights
+## 🏆 Achievements
 
-- Built **real-time applications** using WebSockets  
-- Developed **Chrome extensions** with AI-based workflows  
-- Contributed to **open-source projects**  
-- Solved **200+ LeetCode problems**
-
----
-
-## 📫 Connect With Me
-
-- 📧 Email: radheydetroja@gmail.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/radheydetroja/  
-- 🧠 LeetCode: https://leetcode.com/u/detrojaradhey1205/  
-- 💻 GitHub: https://github.com/DetrojaRadhey  
+- 🥇 Ranked Top 5 out of 1200+ teams in the Odoo x Mindbend Hackathon
+- 🌟 Open-source contributor to Scribbler JS Notebook
+- 🔥 Solved 200+ LeetCode problems
+- 💡 Built multiple full-stack, real-time, and AI-powered applications
 
 ---
 
-⭐ Searching for **Radhey Detroja – Full-Stack Software Engineer**?  
-You’re in the right place.
+## 🌐 Connect
+
+- Portfolio: https://radheydetroja.vercel.app
+- LinkedIn: https://www.linkedin.com/in/radheydetroja/
