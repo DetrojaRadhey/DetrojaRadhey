@@ -1,46 +1,32 @@
-# 👋 Hi, I'm Radhey Detroja
+![Radhey Detroja](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=190&section=header&text=Radhey%20Detroja&fontSize=52&fontAlignY=38&animation=fadeIn&desc=Backend%20%C2%B7%20Node.js%20%C2%B7%20AI%20%C2%B7%20Full%20Stack&descAlignY=60&fontColor=ffffff)
 
 ![Snake animation](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
 
-## 🚀 About Me
+## ⚙️ Tech Stack
 
-- 💻 Software Engineer with a strong interest in building scalable and user-focused applications
-- ⚛️ Full-stack developer experienced with modern web technologies across frontend, backend, and databases
-- 🔍 Passionate about solving real-world problems through clean architecture and efficient system design
-- 🤖 Enthusiastic about AI integrations, automation tools, browser extensions, and developer productivity
-- 🌍 Open-source contributor who enjoys learning, collaborating, and sharing knowledge with the developer community
+![Stack 1](https://go-skill-icons.vercel.app/api/icons?perline=12&i=js,ts,nodejs,express,nestjs,react,nextjs,redux,zustand,tailwind,sass,bootstrap)
 
----
+![Stack 2](https://go-skill-icons.vercel.app/api/icons?perline=12&i=postgres,mongodb,redis,sqlite,supabase,firebase,prisma,api,websocket,vite,vitest,playwright)
 
-## 🛠️ Technical Skills
+![Stack 3](https://go-skill-icons.vercel.app/api/icons?perline=12&i=git,github,docker,linux,postman,vercel,huggingface,langchain,n8n,claude,cursor,warp)
 
-### Languages
-[![Languages](https://skillicons.dev/icons?i=js,ts,go,python)](https://skillicons.dev)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=36BCF7&width=700&height=40&lines=Building+backends+with+Node.js,+Express.js+and+Nest.js;Real-time+features+with+SSE+and+WebSockets;AI+features+with+RAG%2C+Langchain,+transformers.js+and+OCR;Fast+and+reliable+data+layers+with+PostgreSQL%2C+MongoDB+and+Redis)](https://github.com/DetrojaRadhey)
 
-### Frontend
-[![Frontend](https://skillicons.dev/icons?i=react,next,redux,tailwind,html,css)](https://skillicons.dev)
+## 📊 GitHub Stats
 
-### Backend
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,flask,fastapi)](https://skillicons.dev)
+[![Stats](https://github-readme-stats.vercel.app/api?username=DetrojaRadhey&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/DetrojaRadhey) [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DetrojaRadhey&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/DetrojaRadhey)
+![Streak](https://streak-stats.demolab.com/?user=DetrojaRadhey&theme=tokyonight&hide_border=true)
 
-### Databases & Cloud
-[![Database](https://skillicons.dev/icons?i=mongodb,postgres,redis,supabase,sqlite)](https://skillicons.dev)
+## 📱 Contact
 
-### Tools
-[![Tools](https://skillicons.dev/icons?i=git,github,docker,vercel,postman)](https://skillicons.dev)
+- 🌐 **Portfolio:** [radheydetroja.vercel.app](https://radheydetroja.vercel.app)
+- 💼 **LinkedIn:** [linkedin.com/in/radheydetroja](https://www.linkedin.com/in/radheydetroja/)
+- 💬 **X:** [x.com/DetrojaRadhey](https://x.com/DetrojaRadhey)
+- 🧩 **LeetCode:** [leetcode.com/u/detrojaradhey1205](https://leetcode.com/u/detrojaradhey1205)
+- 📧 **Email:** [radheydetroja@gmail.com](mailto:radheydetroja@gmail.com)
 
----
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,30&height=90&section=footer)
 
-## 🏆 Achievements
 
-- 🥇 Ranked Top 5 out of 1200+ teams in the Odoo x Mindbend Hackathon
-- 🌟 Open-source contributor to Scribbler JS Notebook
-- 🔥 Solved 200+ LeetCode problems
-- 💡 Built multiple full-stack, real-time, and AI-powered applications
 
----
 
-## 🌐 Connect
-
-- Portfolio: https://radheydetroja.vercel.app
-- LinkedIn: https://www.linkedin.com/in/radheydetroja/
