@@ -14,7 +14,7 @@
 
 ## 📊 GitHub Stats
 
-[![Stats](https://github-readme-stats.vercel.app/api?username=DetrojaRadhey&show_icons=true&theme=tokyonight&hide_border=true)](https://github.com/DetrojaRadhey) [![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DetrojaRadhey&layout=compact&theme=tokyonight&hide_border=true)](https://github.com/DetrojaRadhey)
+[![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DetrojaRadhey&theme=tokyonight)](https://github.com/DetrojaRadhey) [![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=DetrojaRadhey&theme=tokyonight)](https://github.com/DetrojaRadhey)
 ![Streak](https://streak-stats.demolab.com/?user=DetrojaRadhey&theme=tokyonight&hide_border=true)
 
 ## 📱 Contact
